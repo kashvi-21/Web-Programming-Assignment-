@@ -1,0 +1,74 @@
+body {
+    font-family: Arial;
+    margin: 0;
+}
+
+/* Header */
+header {
+    background: #333;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Navigation */
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+/* Sections */
+section {
+    padding: 40px;
+}
+
+/* Banner */
+.banner {
+    background: #444;
+    color: white;
+    text-align: center;
+    padding: 60px;
+}
+
+/* Grid Layout */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+/* Cards */
+.card {
+    border: 1px solid gray;
+    padding: 15px;
+    text-align: center;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* Buttons */
+button {
+    background: blue;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+
+button:hover {
+    background: darkblue;
+}
+
+/* Forms */
+input, textarea {
+    display: block;
+    margin: 10px 0;
+    padding: 8px;
+    width: 250px;
+}
